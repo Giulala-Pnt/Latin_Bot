@@ -1,0 +1,607 @@
+{
+  "lingua": "Latino",
+  "declinazioni": [
+    {
+      "declinazione": 1,
+      "condizioni": {
+        "suffisso": "a",
+        "numero": "singolare",
+        "genere": "femminile_maschile" },
+      "casi_possibili": ["nominativo", "vocativo", "ablativo"]
+    },
+    {
+      "declinazione": 1,
+      "condizioni": {
+        "suffisso": "ae",
+        "numero": "singolare",
+        "genere": "femminile_maschile" },
+      "casi_possibili": ["genitivo", "dativo"]
+    },
+    {
+      "declinazione": 1,
+      "condizioni": {
+        "suffisso": "am",
+        "numero": "singolare",
+        "genere": "femminile_maschile" },
+      "casi_possibili": ["accusativo"]
+    },
+    {
+      "declinazione": 1,
+      "condizioni": {
+        "suffisso": "ae",
+        "numero": "plurale",
+        "genere": "femminile_maschile" },
+      "casi_possibili": ["nominativo", "vocativo"]
+    },
+    {
+      "declinazione": 1,
+      "condizioni": { "suffisso": "arum",
+        "numero": "plurale",
+        "genere": "femminile_maschile" },
+      "casi_possibili": ["genitivo"]
+    },
+    {
+      "declinazione": 1,
+      "condizioni": {
+        "suffisso": "as",
+        "numero": "plurale",
+        "genere": "femminile_maschile" },
+      "casi_possibili": ["accusativo"]
+    },
+    {
+      "declinazione": 2,
+      "condizioni": {
+        "suffisso": "us",
+        "numero": "singolare",
+        "genere": "maschile_femminile" },
+      "casi_possibili": ["nominativo"]
+    },
+    {
+      "declinazione": 2,
+      "condizioni": {
+        "suffisso": "e",
+        "numero": "singolare",
+        "genere": "maschile_femminile" },
+      "casi_possibili": ["vocativo"]
+    },
+    {
+      "declinazione": 2,
+      "condizioni": {
+        "suffisso": "um",
+        "numero": "singolare",
+        "genere": "neutro" },
+      "casi_possibili": ["nominativo", "accusativo", "vocativo"]
+    },
+    {
+      "declinazione": 2,
+      "condizioni": {
+        "suffisso": "um",
+        "numero": "singolare",
+        "genere": "maschile_femminile" },
+      "casi_possibili": ["accusativo"]
+    },
+    {
+      "declinazione": 2,
+      "condizioni": {
+        "suffisso": "i",
+        "numero": "singolare",
+        "genere": "tutti" },
+      "casi_possibili": ["genitivo"]
+    },
+    {
+      "declinazione": 2,
+      "condizioni": {
+        "suffisso": "o",
+        "numero": "singolare",
+        "genere": "tutti" },
+      "casi_possibili": ["dativo", "ablativo"]
+    },
+    {
+      "declinazione": 2,
+      "condizioni": {
+        "suffisso": "i",
+        "numero": "plurale",
+        "genere": "maschile_femminile" },
+      "casi_possibili": ["nominativo", "vocativo"]
+    },
+    {
+      "declinazione": 2,
+      "condizioni": {
+        "suffisso": "orum",
+        "numero": "plurale",
+        "genere": "tutti" },
+      "casi_possibili": ["genitivo"]
+    },
+    {
+      "declinazione": 2,
+      "condizioni": {
+        "suffisso": "os",
+        "numero": "plurale",
+        "genere": "maschile_femminile" },
+      "casi_possibili": ["accusativo"]
+    },
+    {
+      "declinazione": 2,
+      "condizioni": {
+        "suffisso": "a",
+        "numero": "plurale",
+        "genere": "neutro" },
+      "casi_possibili": ["nominativo", "accusativo", "vocativo"]
+    },
+    {
+      "declinazione": [1, 2],
+      "condizioni": {
+        "suffisso": "is",
+        "numero": "plurale",
+        "genere": "tutti" },
+      "casi_possibili": ["dativo", "ablativo"]
+    },
+    {
+      "declinazione": 3,
+      "condizioni": {
+        "suffisso": "is",
+        "numero": "singolare",
+        "genere": "tutti" },
+      "casi_possibili": ["genitivo"]
+    },
+    {
+      "declinazione": 3,
+      "condizioni": {
+        "suffisso": "i",
+        "numero": "singolare",
+        "genere": "tutti" },
+      "casi_possibili": ["dativo"]
+    },
+    {
+      "declinazione": 3,
+      "condizioni": {
+        "suffisso": "em",
+        "numero": "singolare",
+        "genere": "maschile_femminile" },
+      "casi_possibili": ["accusativo"]
+    },
+    {
+      "declinazione": 3,
+      "condizioni": {
+        "suffisso": "e",
+        "numero": "singolare",
+        "genere": "tutti" },
+      "casi_possibili": ["ablativo"]
+    },
+    {
+      "declinazione": 3,
+      "condizioni": {
+        "suffisso": "es",
+        "numero": "plurale",
+        "genere": "maschile_femminile" },
+      "casi_possibili": ["nominativo", "accusativo", "vocativo"]
+    },
+    {
+      "declinazione": 3,
+      "condizioni": {
+        "suffisso": "a",
+        "numero": "plurale",
+        "genere": "neutro" },
+      "casi_possibili": ["nominativo", "accusativo", "vocativo"]
+    },
+    {
+      "declinazione": 3,
+      "condizioni": {
+        "suffisso": "um",
+        "numero": "plurale",
+        "genere": "tutti" },
+      "casi_possibili": ["genitivo"]
+    },
+    {
+      "declinazione": 3,
+      "condizioni": {
+        "suffisso": "ibus",
+        "numero": "plurale",
+        "genere": "tutti" },
+      "casi_possibili": ["dativo", "ablativo"]
+    },
+    {
+      "declinazione": 4,
+      "condizioni": {
+        "suffisso": "us",
+        "numero": "singolare",
+        "genere": "maschile_femminile" },
+      "casi_possibili": ["nominativo", "genitivo", "vocativo"]
+    },
+    {
+      "declinazione": 4,
+      "condizioni": {
+        "suffisso": "u",
+        "numero": "singolare",
+        "genere": "neutro" },
+      "casi_possibili": ["nominativo", "genitivo", "dativo", "accusativo", "vocativo", "ablativo"]
+    },
+    {
+      "declinazione": 4,
+      "condizioni": {
+        "suffisso": "um",
+        "numero": "singolare",
+        "genere": "maschile_femminile" },
+      "casi_possibili": ["accusativo"]
+    },
+    {
+      "declinazione": 4,
+      "condizioni": {
+        "suffisso": "ui",
+        "numero": "singolare",
+        "genere": "maschile_femminile" },
+      "casi_possibili": ["dativo"]
+    },
+    {
+      "declinazione": 4,
+      "condizioni": {
+        "suffisso": "u",
+        "numero": "singolare",
+        "genere": "maschile_femminile" },
+      "casi_possibili": ["ablativo"]
+    },
+    {
+      "declinazione": 4,
+      "condizioni": {
+        "suffisso": "us",
+        "numero": "plurale",
+        "genere": "maschile_femminile" },
+      "casi_possibili": ["nominativo", "accusativo", "vocativo"]
+    },
+    {
+      "declinazione": 4,
+      "condizioni": {
+        "suffisso": "ua",
+        "numero": "plurale",
+        "genere": "neutro" },
+      "casi_possibili": ["nominativo", "accusativo", "vocativo"]
+    },
+    {
+      "declinazione": 4,
+      "condizioni": {
+        "suffisso": "uum",
+        "numero": "plurale",
+        "genere": "tutti" },
+      "casi_possibili": ["genitivo"]
+    },
+    {
+      "declinazione": [4, 5],
+      "condizioni": {
+        "suffisso": "ibus",
+        "numero": "plurale",
+        "genere": "tutti" },
+      "casi_possibili": ["dativo", "ablativo"]
+    },
+    {
+      "declinazione": 5,
+      "condizioni": {
+        "suffisso": "es",
+        "numero": "singolare",
+        "genere": "femminile_maschile" },
+      "casi_possibili": ["nominativo", "vocativo"]
+    },
+    {
+      "declinazione": 5,
+      "condizioni": {
+        "suffisso": "ei",
+        "numero": "singolare",
+        "genere": "femminile_maschile" },
+      "casi_possibili": ["genitivo", "dativo"]
+    },
+    {
+      "declinazione": 5,
+      "condizioni": {
+        "suffisso": "em",
+        "numero": "singolare",
+        "genere": "femminile_maschile" },
+      "casi_possibili": ["accusativo"]
+    },
+    {
+      "declinazione": 5,
+      "condizioni": {
+        "suffisso": "e",
+        "numero": "singolare",
+        "genere": "femminile_maschile" },
+      "casi_possibili": ["ablativo"]
+    },
+    {
+      "declinazione": 5,
+      "condizioni": {
+        "suffisso": "es",
+        "numero": "plurale",
+        "genere": "femminile_maschile" },
+      "casi_possibili": ["nominativo", "accusativo", "vocativo"]
+    },
+    {
+      "declinazione": 5,
+      "condizioni": {
+        "suffisso": "erum",
+        "numero": "plurale",
+        "genere": "femminile_maschile" },
+      "casi_possibili": ["genitivo"]
+    }
+  ],
+
+   "pronomi_personali": [
+   {
+    "ego": "io",
+    "mè": "me",
+    "tu": "tu",
+    "tè": "te",
+    "nos": "noi",
+    "vos": "voi",
+    "elli": "essi (soggetto maschile)",
+    "essi": "essi (soggetto/complemento maschile)",
+    "li": "li (complemento maschile)",
+    "elle": "esse (soggetto femminile)",
+    "esse": "esse (soggetto/complemento femminile)",
+    "illorum": "loro",
+    "se": "se (riflessivo tonico)",
+    "sì": "si (riflessivo clitico)"
+  }
+  ],
+
+  "aggettivi/pronomiPossessivi": [
+    {
+      "meum": "mio",
+      "meam": "mia",
+      "meas": "mie",
+      "mei": "miei",
+      "Tuum, too": "tuo",
+      "Tuam,tòa": "tua",
+      "Tuas, tòe": "tue",
+      "Tui, toi": "tuoi",
+      "sui,soi": "suoi",
+      "nostrum": "nostro",
+      "nostram": "nostra",
+      "nostri": "nostri",
+      "nostras": "nostre",
+      "vostrum": "vostro",
+      "vostram": "vostra",
+      "vostri": "vostri",
+      "vostras": "vostre"
+    }
+  ],
+
+   "dimostrativi_e_indefiniti": [
+   {
+    "hoc": "ciò",
+    "per hoc": "perciò",
+    "ipsum": "stesso",
+    "metipsimum": "medesimo",
+    "aliquem unum": "alcuno",
+    "certum": "certo",
+    "talem": "tale",
+    "auterum": "altro",
+    "omnem": "ogni",
+    "totum": "tutto",
+    "nescuno": "nessuno",
+    "nullam res": "nulla"
+  }
+  ],
+
+  "articoli_e_preposizioni_da_latino_volgare": [
+  {
+    "illum": "lo",
+    "illi": "gli / i",
+    "illam": "la",
+    "illas": "le",
+    "illae": "le",
+    "ad illum": "allo",
+    "in illi": "negli / nei",
+    "de illam": "della",
+    "cum illum": "col",
+    "de ab illas": "dalla"
+  }
+  ],
+
+  "verbi": [
+    {
+      "tempo_modo": "Presente Indicativo Attivo",
+      "mappature": [
+        { "latino": "o", "italiano": "o" },
+        { "latino": "as", "italiano": "i" },
+        { "latino": "es", "italiano": "i" },
+        { "latino": "is", "italiano": "i" },
+        { "latino": "at", "italiano": "a" },
+        { "latino": "et", "italiano": "e" },
+        { "latino": "it", "italiano": "e" },
+        { "latino": "amus", "italiano": "iamo" },
+        { "latino": "emus", "italiano": "iamo" },
+        { "latino": "imus", "italiano": "iamo" },
+        { "latino": "atis", "italiano": "ate" },
+        { "latino": "etis", "italiano": "ete" },
+        { "latino": "itis", "italiano": "ite" },
+        { "latino": "ant", "italiano": "ano" },
+        { "latino": "ent", "italiano": "ono" },
+        { "latino": "unt", "italiano": "ono" }
+      ]
+    },
+
+    {
+      "tempo_modo": "Presente Indicativo Passivo",
+      "mappature": [
+        { "latino": "or", "italiano": "sono -ato/-uto/-ito" },
+        { "latino": "aris", "italiano": "sei -ato/-uto/-ito" },
+        { "latino": "eris", "italiano": "sei -ato/-uto/-ito" },
+        { "latino": "atur", "italiano": "è -ato" },
+        { "latino": "etur", "italiano": "è -uto" },
+        { "latino": "itur", "italiano": "è -ito" },
+        { "latino": "amur", "italiano": "siamo -ato" },
+        { "latino": "emur", "italiano": "siamo -uto" },
+        { "latino": "imur", "italiano": "siamo -ito" },
+        { "latino": "amini", "italiano": "siete -ato/-uto/-ito" },
+        { "latino": "antur", "italiano": "sono -ato" },
+        { "latino": "entur", "italiano": "sono -uto" },
+        { "latino": "untur", "italiano": "sono -ito" }
+      ]
+    },
+
+    {
+      "tempo_modo": "Imperfetto Indicativo Attivo",
+      "mappature": [
+        { "latino": "abam", "italiano": "avo" },
+        { "latino": "ebam", "italiano": "evo" },
+        { "latino": "iebam", "italiano": "ivo" },
+        { "latino": "abas", "italiano": "avi" },
+        { "latino": "ebas", "italiano": "evi" },
+        { "latino": "iebas", "italiano": "ivi" },
+        { "latino": "abat", "italiano": "ava" },
+        { "latino": "ebat", "italiano": "eva" },
+        { "latino": "iebat", "italiano": "iva" },
+        { "latino": "abamus", "italiano": "avamo" },
+        { "latino": "ebamus", "italiano": "evamo" },
+        { "latino": "iebamus", "italiano": "ivamo" },
+        { "latino": "abatis", "italiano": "avate" },
+        { "latino": "ebatis", "italiano": "evate" },
+        { "latino": "iebatis", "italiano": "ivate" },
+        { "latino": "abant", "italiano": "avano" },
+        { "latino": "ebant", "italiano": "evano" },
+        { "latino": "iebant", "italiano": "ivano" }
+      ]
+    },
+
+    {
+      "tempo_modo": "Imperfetto Indicativo Passivo",
+      "mappature": [
+        { "latino": "abar", "italiano": "ero lodato / -ato" },
+        { "latino": "ebar", "italiano": "ero avvisato / -uto" },
+        { "latino": "iebar", "italiano": "ero udito / -ito" },
+        { "latino": "abaris", "italiano": "eri -ato" },
+        { "latino": "ebaris", "italiano": "eri -uto" },
+        { "latino": "iebaris", "italiano": "eri -ito" },
+        { "latino": "abatur", "italiano": "era -ato" },
+        { "latino": "ebatur", "italiano": "era -uto" },
+        { "latino": "iebatur", "italiano": "era -ito" },
+        { "latino": "abamur", "italiano": "eravamo -ato" },
+        { "latino": "ebamur", "italiano": "eravamo -uto" },
+        { "latino": "iebamur", "italiano": "eravamo -ito" },
+        { "latino": "abamini", "italiano": "eravate -ato" },
+        { "latino": "ebamini", "italiano": "eravate -uto" },
+        { "latino": "iebamini", "italiano": "eravate -ito" },
+        { "latino": "abantur", "italiano": "erano -ato" },
+        { "latino": "ebantur", "italiano": "erano -uto" },
+        { "latino": "iebantur", "italiano": "erano -ito" }
+      ]
+    },
+
+    {
+      "tempo_modo": "Futuro Semplice Indicativo",
+      "nota": "Evoluto in italiano tramite infinito + presente di habere",
+      "mappature": [
+        { "latino": "abo", "italiano": "erò" },
+        { "latino": "ebo", "italiano": "erò" },
+        { "latino": "am", "italiano": "erò / irò" },
+        { "latino": "abis", "italiano": "erai" },
+        { "latino": "ebis", "italiano": "erai" },
+        { "latino": "es", "italiano": "erai / irai" },
+        { "latino": "abit", "italiano": "erà" },
+        { "latino": "ebit", "italiano": "erà" },
+        { "latino": "et", "italiano": "erà / irà" },
+        { "latino": "abimus", "italiano": "eremo" },
+        { "latino": "ebimus", "italiano": "eremo" },
+        { "latino": "emus", "italiano": "eremo / iremo" },
+        { "latino": "abitis", "italiano": "erete" },
+        { "latino": "ebitis", "italiano": "erete" },
+        { "latino": "etis", "italiano": "erete / irete" },
+        { "latino": "abunt", "italiano": "eranno" },
+        { "latino": "ebunt", "italiano": "eranno" },
+        { "latino": "ent", "italiano": "eranno / iranno" }
+      ]
+    },
+
+    {
+      "tempo_modo": "Futuro Semplice Passivo",
+      "mappature": [
+        { "latino": "abor", "italiano": "sarò -ato" },
+        { "latino": "ebor", "italiano": "sarò -uto" },
+        { "latino": "iar", "italiano": "sarò -ito" },
+        { "latino": "aberis", "italiano": "sarai -ato" },
+        { "latino": "eberis", "italiano": "sarai -uto" },
+        { "latino": "ieris", "italiano": "sarai -ito" },
+        { "latino": "abitur", "italiano": "sarà -ato" },
+        { "latino": "ebiturn", "italiano": "sarà -uto" },
+        { "latino": "ietur", "italiano": "sarà -ito" },
+        { "latino": "abimur", "italiano": "saremo -ato" },
+        { "latino": "ebimur", "italiano": "saremo -uto" },
+        { "latino": "iemur", "italiano": "saremo -ito" },
+        { "latino": "abimini", "italiano": "sarete -ato" },
+        { "latino": "ebimini", "italiano": "sarete -uto" },
+        { "latino": "iemini", "italiano": "sarete -ito" },
+        { "latino": "abuntur", "italiano": "saranno -ato" },
+        { "latino": "ebuntur", "italiano": "saranno -uto" },
+        { "latino": "ientur", "italiano": "saranno -ito" }
+      ]
+    },
+
+    {
+      "tempo_modo": "Perfetto Indicativo Attivo (Passato Remoto)",
+      "mappature": [
+        { "latino": "avi", "italiano": "ai" },
+        { "latino": "evi", "italiano": "ei" },
+        { "latino": "ivi", "italiano": "ii" },
+        { "latino": "avisti", "italiano": "asti" },
+        { "latino": "evisti", "italiano": "esti" },
+        { "latino": "ivisti", "italiano": "isti" },
+        { "latino": "avit", "italiano": "ò" },
+        { "latino": "evit", "italiano": "é" },
+        { "latino": "ivit", "italiano": "ì" },
+        { "latino": "avimus", "italiano": "ammo" },
+        { "latino": "evimus", "italiano": "emmo" },
+        { "latino": "ivimus", "italiano": "immo" },
+        { "latino": "avistis", "italiano": "aste" },
+        { "latino": "evistis", "italiano": "este" },
+        { "latino": "ivistis", "italiano": "iste" },
+        { "latino": "averunt", "italiano": "arono" },
+        { "latino": "everunt", "italiano": "erono" },
+        { "latino": "iverunt", "italiano": "irono" }
+      ]
+    },
+    {
+      "tempo_modo": "Piuccheperfetto Congiuntivo (Evoluto in Trapassato Prossimo o Congiuntivo Imperfetto)",
+      "mappature": [
+        { "latino": "avissem", "italiano": "assi" },
+        { "latino": "evissem", "italiano": "essi" },
+        { "latino": "ivissem", "italiano": "issi" },
+        { "latino": "avisses", "italiano": "assi" },
+        { "latino": "evisses", "italiano": "essi" },
+        { "latino": "ivisses", "italiano": "issi" },
+        { "latino": "avisset", "italiano": "asse" },
+        { "latino": "evisset", "italiano": "esse" },
+        { "latino": "ivisset", "italiano": "isse" },
+        { "latino": "avissemus", "italiano": "assimo" },
+        { "latino": "evissemus", "italiano": "essimo" },
+        { "latino": "ivissemus", "italiano": "issimo" },
+        { "latino": "avissetis", "italiano": "aste" },
+        { "latino": "evissetis", "italiano": "este" },
+        { "latino": "ivissetis", "italiano": "iste" },
+        { "latino": "avissent", "italiano": "assero" },
+        { "latino": "evissent", "italiano": "essero" },
+        { "latino": "ivissent", "italiano": "issero" }
+      ]
+    },
+    {
+      "tempo_modo": "Forme Passive (Azione Perifrastica)",
+      "nota": "Il passivo latino con participio + sum diventa il passato prossimo passivo italiano",
+      "mappature": [
+        { "latino": "atus sum", "italiano": "sono stato -ato" },
+        { "latino": "etus sum", "italiano": "sono stato -uto" },
+        { "latino": "itus sum", "italiano": "sono stato -ito" },
+        { "latino": "atus eram", "italiano": "ero stato -ato" },
+        { "latino": "atus ero", "italiano": "sarò stato -ato" }
+      ]
+    },
+    {
+      "tempo_modo": "Modi Indefiniti",
+      "mappature": [
+        { "latino": "are", "italiano": "are" },
+        { "latino": "ere", "italiano": "ere" },
+        { "latino": "ire", "italiano": "ire" },
+        { "latino": "andus", "italiano": "da -are" },
+        { "latino": "endus", "italiano": "da -ere / da -ire" },
+        { "latino": "andum", "italiano": "a -are" },
+        { "latino": "endo", "italiano": "con il -ere / -ire" }
+      ]
+    }
+  ]
+}

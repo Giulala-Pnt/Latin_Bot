@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "parola": "abduco",
+    "significato": "prendere",
+    "sinonimi": ["afferrare", "pigliare", "portare via"]
+  },
+  {
+    "id": 2,
+    "parola": "accurro",
+    "significato": "accorrere",
+    "sinonimi": ["precipitarsi", "sopraggiungere", "intervenire"]
+  },
+  {
+    "id": 3,
+    "parola": "adiuvo",
+    "significato": "aiutare",
+    "sinonimi": ["soccorrere", "assistere", "supportare"]
+  },
+  {
+    "id": 4,
+    "parola": "aedifico",
+    "significato": "costruire",
+    "sinonimi": ["edificare", "fabbricare", "erigere"]
+  },
+  {
+    "id": 5,
+    "parola": "agito",
+    "significato": "agitare",
+    "sinonimi": ["scuotere", "muovere", "sballottare"]
+  },
+  {
+    "id": 6,
+    "parola": "ambulo",
+    "significato": "vagare",
+    "sinonimi": ["girovagare", "errare", "passeggiare"]
+  },
+  {
+    "id": 7,
+    "parola": "amitto",
+    "significato": "perdere",
+    "sinonimi": ["smarrire", "lasciare"]
+  },
+  {
+    "id": 8,
+    "parola": "amo",
+    "significato": "amare",
+    "sinonimi": ["adorare", "voler bene", "apprezzare"]
+  },
+  {
+    "id": 9,
+    "parola": "appareo",
+    "significato": "apparire",
+    "sinonimi": ["mostrarsi", "comparire", "manifestarsi"]
+  },
+  {
+    "id": 10,
+    "parola": "apprehendo",
+    "significato": "afferrare",
+    "sinonimi": ["impugnare", "catturare", "ghermire"]
+  },
+  {
+    "id": 11,
+    "parola": "apto",
+    "significato": "adattare",
+    "sinonimi": ["adeguare", "sistemare", "accomodare"]
+  },
+  {
+    "id": 12,
+    "parola": "aro",
+    "significato": "arare",
+    "sinonimi": ["dissodare", "solcare", "lavorare la terra"]
+  },
+  {
+    "id": 13,
+    "parola": "ascendo",
+    "significato": "salire",
+    "sinonimi": ["montare", "arrampicarsi", "inerpicarsi"]
+  },
+  {
+    "id": 14,
+    "parola": "audio",
+    "significato": "sentire",
+    "sinonimi": ["ascoltare", "udire", "percepire"]
+  },
+  {
+    "id": 15,
+    "parola": "cado",
+    "significato": "cadere",
+    "sinonimi": ["cascare", "precipitare", "crollare"]
+  },
+  {
+    "id": 16,
+    "parola": "caedo",
+    "significato": "cedere",
+    "sinonimi": ["arrendersi", "soccombere", "arretrare"]
+  },
+  {
+    "id": 17,
+    "parola": "cano",
+    "significato": "cantare",
+    "sinonimi": ["intonare", "inneggiare", "vocalizzare"]
+  },
+  {
+    "id": 18,
+    "parola": "canto",
+    "significato": "risuonare",
+    "sinonimi": ["echeggiare", "rimbombare", "riecheggiare"]
+  },
+  {
+    "id": 19,
+    "parola": "capio",
+    "significato": "prendere",
+    "sinonimi": ["catturare", "impadronirsi", "acquisire"]
+  },
+  {
+    "id": 20,
+    "parola": "celebro",
+    "significato": "celebrare",
+    "sinonimi": ["festeggiare", "onorare", "esaltare"]
+  }
+]
